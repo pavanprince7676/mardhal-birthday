@@ -1,0 +1,717 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root{--bg:#08050d;--bg2:#13091b;--pink:#ff8fcf;--rose:#ff5ca8;--purple:#9d7cff;--gold:#e7c98a;--muted:rgba(255,255,255,.68);--border:rgba(255,255,255,.15)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#fff;font-family:Inter,sans-serif;background:radial-gradient(circle at 20% 5%,#8b5cf622,transparent 30%),radial-gradient(circle at 90% 25%,#ff5ca811,transparent 30%),linear-gradient(135deg,var(--bg),var(--bg2));overflow-x:hidden}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Cormorant Garamond",serif}.glass{background:linear-gradient(135deg,#ffffff12,#ffffff05);border:1px solid var(--border);box-shadow:0 25px 80px #0008;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}.particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.particles span{position:absolute;top:100%;border-radius:50%;background:#fff;box-shadow:0 0 12px #ffb4df;animation:float linear infinite}@keyframes float{to{transform:translateY(-120vh);opacity:0}}
+.orb{position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(110px);opacity:.12;pointer-events:none;z-index:0}.orb-a{background:#a56cff;top:-180px;left:-150px}.orb-b{background:#ff4e9b;right:-160px;top:40%}
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:#050309ee}.intro-card{width:min(720px,100%);padding:clamp(35px,7vw,75px);border-radius:40px;text-align:center}.intro h1{font-size:clamp(52px,9vw,100px);line-height:.82;margin:20px 0}.intro h1 em,.hero h1 em,.final h2 em{font-style:normal;background:linear-gradient(120deg,#fff,#ffc3e5,#bba8ff);-webkit-background-clip:text;color:transparent}.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}.date{letter-spacing:5px;color:var(--muted)}.lead{font:clamp(20px,3vw,28px) "Cormorant Garamond",serif;line-height:1.4;color:#ffffffd9}.btn{display:inline-flex;align-items:center;gap:9px;border:0;border-radius:999px;padding:14px 23px;color:#fff;background:linear-gradient(135deg,#ff5ca8,#8d6cff);box-shadow:0 14px 40px #ff5ca833;transition:.3s}.btn:hover{transform:translateY(-3px)}.btn.gold{background:linear-gradient(135deg,#d6b76e,#fff0b8);color:#24170a}.btn.secondary{background:#ffffff0b;border:1px solid var(--border);box-shadow:none}.circle{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#ffffff0c;color:#fff;display:grid;place-items:center}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1120px,94%);border-radius:999px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between}.nav>a{font:26px "Cormorant Garamond",serif}.navlinks{display:flex;gap:22px;font-size:12px;color:#ffffffb8}.navlinks a:hover{color:#fff}
+main,footer{position:relative;z-index:1}section{width:min(1120px,92%);margin:auto;padding:105px 0}.hero{min-height:100vh;display:grid;place-items:center;text-align:center}.hero-content{max-width:900px}.hero h1{font-size:clamp(80px,14vw,170px);line-height:.72;margin:25px 0}.hero h1 em{display:block;font:clamp(25px,4vw,58px) "Cormorant Garamond",serif;margin-top:25px}.hero p{max-width:680px;margin:35px auto;color:var(--muted);line-height:1.8}.scroll{margin-top:55px;color:#ffffff66}.section-head{text-align:center;margin-bottom:48px}.section-head h2{font-size:clamp(44px,7vw,78px);line-height:.9;margin:15px 0}.section-head p{max-width:650px;margin:auto;color:var(--muted);line-height:1.8}.count-wrap{padding:30px;border-radius:30px}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.time{border-radius:22px;padding:25px 10px;text-align:center}.time b{display:block;font:clamp(42px,6vw,65px) "Cormorant Garamond",serif}.time small{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.today{text-align:center;font:clamp(35px,6vw,70px) "Cormorant Garamond",serif;color:#ffc2e4}
+.letter{max-width:850px;margin:auto;padding:50px;border-radius:32px;text-align:center}.letter h3{font-size:38px}.letter-body{margin-top:25px;padding:20px;border-radius:22px}.textarea,.input{width:100%;border:1px solid var(--border);background:#0003;color:#fff;border-radius:14px;padding:13px;outline:0}.textarea{min-height:230px;resize:vertical;line-height:1.7}.input{margin:6px 0}.gallery{columns:4 220px;column-gap:15px}.media{break-inside:avoid;position:relative;margin-bottom:15px;overflow:hidden;border-radius:22px;border:1px solid var(--border);background:#120b18}.media img,.media video{display:block;width:100%;height:auto}.media-caption{position:absolute;bottom:0;left:0;right:0;padding:28px 12px 12px;background:linear-gradient(transparent,#000c);display:flex;justify-content:space-between;align-items:end;font-size:12px}.media-caption button{background:#ffffff12;color:#fff;border:0;border-radius:50%;width:28px;height:28px}.empty{padding:60px;text-align:center;border-radius:25px;color:var(--muted)}
+.song-card{max-width:900px;margin:auto;border-radius:32px;padding:30px;display:flex;gap:28px;align-items:center}.album{width:175px;height:175px;border-radius:25px;display:grid;place-items:center;font-size:60px;background:radial-gradient(circle at 35% 30%,#ffc0e2,transparent 15%),linear-gradient(135deg,#8b5cf6,#ff5ca8);flex:none}.song-main{flex:1}.upload{display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border:1px dashed #ffffff44;border-radius:999px;margin:7px 0;color:#ffffffc7;cursor:pointer}.upload input{display:none}.range{width:100%;accent-color:#ff73b8}.player-row{display:flex;align-items:center;gap:10px}.visualizer{display:flex;gap:4px;align-items:center;height:35px;margin-left:5px}.visualizer i{display:block;width:4px;height:8px;border-radius:4px;background:linear-gradient(#ff8fcf,#8d78ff)}.visualizer.active i{animation:wave .7s infinite alternate}.visualizer i:nth-child(2){animation-delay:.1s}.visualizer i:nth-child(3){animation-delay:.2s}.visualizer i:nth-child(4){animation-delay:.3s}@keyframes wave{to{height:30px}}
+.timeline{max-width:950px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#ff8fcf99,#9d7cff99,transparent)}.timeline-item{width:50%;padding:0 42px 40px;position:relative}.timeline-item.right{margin-left:50%}.timeline-item>span{position:absolute;top:10px;width:13px;height:13px;border-radius:50%;background:#ff9bce;box-shadow:0 0 20px #ff5ca8}.timeline-item:not(.right)>span{right:-6px}.timeline-item.right>span{left:-6px}.timeline-item .glass{padding:24px;border-radius:23px}.timeline-item small{color:var(--gold);letter-spacing:2px}.timeline-item h3{font-size:30px;margin:8px 0}.timeline-item p{color:var(--muted);line-height:1.7;margin:0}
+.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.reason{min-height:180px;perspective:900px;cursor:pointer}.reason-inner{height:100%;min-height:180px;position:relative;transform-style:preserve-3d;transition:.65s}.reason.flipped .reason-inner{transform:rotateY(180deg)}.reason-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:23px;display:grid;place-items:center;text-align:center;padding:18px}.reason-face.front{background:#ffffff08}.reason-face.front b{font:55px "Cormorant Garamond",serif;color:#ffc3e4}.reason-face.front small{color:var(--muted)}.reason-face.back{transform:rotateY(180deg);background:linear-gradient(135deg,#ff5ca81c,#8d6cff20)}.reason-face.back p{color:#ffffffdd;line-height:1.5}.featured{min-height:500px;border-radius:32px;padding:50px;display:flex;align-items:end;background:linear-gradient(90deg,#000d,#0002),url("https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1600&q=85") center/cover}.featured h2{font-size:70px;margin:10px 0}.featured p{color:var(--muted);line-height:1.8;max-width:600px}.surprise{text-align:center;padding:70px 30px;border-radius:35px}.surprise h2{font-size:55px}.surprise-message{max-width:750px;margin:35px auto 0}.surprise-message h3{font-size:clamp(32px,5vw,58px);color:#ffc2e4}.surprise-message p{color:var(--muted)}
+.center{display:flex;margin:0 auto}.final{min-height:90vh;display:grid;place-items:center;text-align:center}.final-card{padding:65px 35px;border-radius:40px;max-width:900px}.final-card h2{font-size:clamp(55px,9vw,110px);line-height:.82}.final-card p{max-width:650px;margin:20px auto;color:var(--muted);line-height:1.9}.final-card strong{display:block;font:32px "Cormorant Garamond",serif;margin:30px 0}.final-card .btn{margin-top:15px}
+.cinematic{position:fixed;inset:0;z-index:200;background:#030207;display:grid;place-items:center}.cinematic-media{position:absolute;inset:0;display:grid;place-items:center}.cinematic-media img,.cinematic-media video{width:100%;height:100%;object-fit:contain}.cinematic-gradient{position:absolute;inset:0;background:linear-gradient(#0007,transparent 35%,transparent 55%,#000c)}.cinematic .close{position:absolute;z-index:3;right:20px;top:20px;width:48px;height:48px;border-radius:50%;background:#0006;color:#fff;border:1px solid #fff3}.cinematic-caption{position:absolute;z-index:2;bottom:15%;width:90%;text-align:center;font:clamp(30px,5vw,70px) "Cormorant Garamond",serif;text-shadow:0 4px 25px #000}.cinematic-controls{position:absolute;z-index:3;bottom:30px;display:flex;gap:10px}
+.admin-overlay{position:fixed;inset:0;z-index:150;background:#030207eF;backdrop-filter:blur(12px);display:grid;place-items:center;padding:18px;overflow:auto}.admin-login{width:min(430px,100%);padding:35px;border-radius:28px;text-align:center}.admin-login h2{font-size:40px}.text-btn{border:0;background:none;color:#ffffff99;margin:10px;cursor:pointer}.danger{color:#ff9ac9}.admin-panel{width:min(1050px,100%);max-height:92vh;overflow:auto;padding:28px;border-radius:28px}.admin-top{display:flex;justify-content:space-between;align-items:center}.tabs{display:flex;gap:8px;margin:20px 0}.tabs button{border:1px solid var(--border);background:#ffffff08;color:#fff;padding:10px 15px;border-radius:999px}.tabs button.active{background:#ff5ca833}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.admin-grid label{color:#ffffffbb;font-size:13px}.admin-grid .textarea{margin-top:7px}.upload-row{display:flex;gap:10px;flex-wrap:wrap}.admin-media{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}.admin-media>div{padding:12px;border:1px solid var(--border);border-radius:18px}.admin-media img,.admin-media video{width:100%;height:160px;object-fit:cover;border-radius:12px}.save{margin-top:20px}
+footer{text-align:center;padding:40px 20px 100px;color:#ffffff66;font-size:12px}
+@media(max-width:800px){.navlinks{display:none}.countdown{grid-template-columns:repeat(2,1fr)}.song-card{flex-direction:column;text-align:center}.song-main{width:100%}.reasons{grid-template-columns:repeat(2,1fr)}.timeline:before{left:7px}.timeline-item,.timeline-item.right{width:100%;margin:0;padding:0 0 30px 34px}.timeline-item:not(.right)>span,.timeline-item.right>span{left:1px;right:auto}.admin-grid{grid-template-columns:1fr}.admin-media{grid-template-columns:1fr 1fr}.featured{min-height:430px;padding:30px}.featured h2{font-size:55px}}
+@media(max-width:500px){section{padding:80px 0}.nav{top:auto;bottom:12px}.gallery{columns:2 150px}.reasons{gap:9px}.reason,.reason-inner{min-height:150px}.reason-face.front b{font-size:42px}.admin-media{grid-template-columns:1fr}.intro-card{border-radius:28px}.intro h1{font-size:55px}.album{width:145px;height:145px}.featured{min-height:420px}.cinematic-caption{bottom:18%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+
+/* =========================================================
+   3D LOVE EXPERIENCE
+   Visual only — does not affect Firebase / Cloudinary
+   ========================================================= */
+
+.special-memory-section {
+  perspective: 1400px;
+}
+
+.featured-3d {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  min-height: 560px;
+
+  background:
+    radial-gradient(
+      circle at 72% 42%,
+      rgba(255, 91, 173, .18),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at 82% 65%,
+      rgba(142, 108, 255, .20),
+      transparent 30%
+    ),
+    linear-gradient(
+      115deg,
+      rgba(5, 3, 10, .96),
+      rgba(20, 8, 30, .72)
+    );
+}
+
+/* Cinematic light behind everything */
+
+.featured-3d::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  right: -160px;
+  top: -150px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 145, 207, .30),
+      rgba(157, 124, 255, .12) 35%,
+      transparent 70%
+    );
+
+  filter: blur(35px);
+  z-index: -2;
+
+  animation: memoryLight 7s ease-in-out infinite alternate;
+}
+
+.featured-3d::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      120deg,
+      transparent 20%,
+      rgba(255,255,255,.05) 45%,
+      transparent 60%
+    );
+
+  transform: translateX(-120%);
+  animation: glassSweep 9s ease-in-out infinite;
+
+  pointer-events: none;
+  z-index: 4;
+}
+
+@keyframes memoryLight {
+  0% {
+    transform: scale(.85) translate3d(0,0,0);
+    opacity: .55;
+  }
+
+  100% {
+    transform: scale(1.15) translate3d(-30px,25px,0);
+    opacity: .9;
+  }
+}
+
+@keyframes glassSweep {
+  0%, 55% {
+    transform: translateX(-120%);
+  }
+
+  75%, 100% {
+    transform: translateX(120%);
+  }
+}
+
+
+/* =========================================================
+   3D HEART SCENE
+   ========================================================= */
+
+.love3d-scene {
+  position: absolute;
+
+  width: 430px;
+  height: 430px;
+
+  right: 6%;
+  top: 50%;
+
+  transform:
+    translateY(-50%)
+    translateZ(80px);
+
+  transform-style: preserve-3d;
+
+  pointer-events: none;
+
+  z-index: 2;
+}
+
+
+/* Soft glowing atmosphere */
+
+.love3d-glow {
+  position: absolute;
+
+  width: 270px;
+  height: 270px;
+
+  left: 80px;
+  top: 80px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 98, 174, .34),
+      rgba(157, 124, 255, .18) 35%,
+      transparent 70%
+    );
+
+  filter: blur(35px);
+
+  animation:
+    heartGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes heartGlow {
+  from {
+    transform: scale(.85);
+    opacity: .55;
+  }
+
+  to {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   3D ORBITS
+   ========================================================= */
+
+.love3d-orbit {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  width: 310px;
+  height: 125px;
+
+  border: 1px solid rgba(255, 190, 226, .32);
+
+  border-radius: 50%;
+
+  transform-style: preserve-3d;
+
+  box-shadow:
+    0 0 20px rgba(255, 112, 188, .12),
+    inset 0 0 20px rgba(255, 255, 255, .04);
+}
+
+.orbit-one {
+  transform:
+    translate(-50%, -50%)
+    rotateX(67deg)
+    rotateZ(-18deg);
+
+  animation:
+    orbitRotateOne 8s linear infinite;
+}
+
+.orbit-two {
+  width: 360px;
+  height: 145px;
+
+  transform:
+    translate(-50%, -50%)
+    rotateY(67deg)
+    rotateZ(20deg);
+
+  border-color: rgba(184, 164, 255, .24);
+
+  animation:
+    orbitRotateTwo 11s linear infinite reverse;
+}
+
+@keyframes orbitRotateOne {
+  from {
+    transform:
+      translate(-50%, -50%)
+      rotateX(67deg)
+      rotateZ(-18deg);
+  }
+
+  to {
+    transform:
+      translate(-50%, -50%)
+      rotateX(67deg)
+      rotateZ(342deg);
+  }
+}
+
+@keyframes orbitRotateTwo {
+  from {
+    transform:
+      translate(-50%, -50%)
+      rotateY(67deg)
+      rotateZ(20deg);
+  }
+
+  to {
+    transform:
+      translate(-50%, -50%)
+      rotateY(67deg)
+      rotateZ(-340deg);
+  }
+}
+
+
+/* =========================================================
+   3D GLASS HEART
+   ========================================================= */
+
+.love3d-heart {
+  position: absolute;
+
+  width: 145px;
+  height: 145px;
+
+  left: 50%;
+  top: 50%;
+
+  transform:
+    translate(-50%, -50%)
+    rotate(-45deg)
+    translateZ(80px);
+
+  transform-style: preserve-3d;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 210, 235, .95),
+      rgba(255, 82, 166, .82) 35%,
+      rgba(145, 91, 255, .78) 75%,
+      rgba(83, 47, 145, .72)
+    );
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 30px 80px rgba(255, 71, 166, .30),
+    0 0 50px rgba(255, 115, 192, .28),
+    inset 12px 12px 25px rgba(255,255,255,.32),
+    inset -15px -15px 25px rgba(67,20,80,.32);
+
+  animation:
+    heartFloat 5s ease-in-out infinite;
+
+  backdrop-filter: blur(10px);
+}
+
+
+/* Heart lobes */
+
+.love3d-heart::before,
+.love3d-heart::after {
+  content: "";
+
+  position: absolute;
+
+  width: 145px;
+  height: 145px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 210, 235, .95),
+      rgba(255, 82, 166, .82) 35%,
+      rgba(145, 91, 255, .78) 75%
+    );
+
+  box-shadow:
+    inset 10px 10px 20px rgba(255,255,255,.25),
+    inset -10px -10px 20px rgba(64,20,80,.20);
+}
+
+.love3d-heart::before {
+  top: -72px;
+  left: 0;
+}
+
+.love3d-heart::after {
+  top: 0;
+  left: 72px;
+}
+
+
+/* Heart symbol */
+
+.love3d-heart span {
+  position: absolute;
+
+  z-index: 5;
+
+  left: 42px;
+  top: 45px;
+
+  color: rgba(255,255,255,.88);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 65px;
+
+  transform:
+    rotate(45deg)
+    translateZ(40px);
+
+  text-shadow:
+    0 4px 8px rgba(255,255,255,.25),
+    0 10px 35px rgba(255, 73, 170, .55);
+
+  animation:
+    heartPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes heartFloat {
+  0%, 100% {
+    transform:
+      translate(-50%, -50%)
+      rotate(-45deg)
+      translateZ(80px)
+      translateY(0);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      rotate(-40deg)
+      translateZ(110px)
+      translateY(-18px);
+  }
+}
+
+@keyframes heartPulse {
+  0%, 100% {
+    transform:
+      rotate(45deg)
+      translateZ(40px)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      rotate(45deg)
+      translateZ(55px)
+      scale(1.08);
+  }
+}
+
+
+/* Shiny glass reflection */
+
+.heart-shine {
+  position: absolute;
+
+  width: 48px;
+  height: 85px;
+
+  left: 30px;
+  top: 10px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(255,255,255,.65),
+      rgba(255,255,255,0)
+    );
+
+  filter: blur(2px);
+
+  opacity: .75;
+
+  transform:
+    rotate(20deg)
+    translateZ(100px);
+
+  z-index: 8;
+}
+
+
+/* =========================================================
+   FLOATING 3D PARTICLES
+   ========================================================= */
+
+.love3d-particle {
+  position: absolute;
+
+  font-family:
+    Georgia,
+    serif;
+
+  color: rgba(255, 183, 222, .85);
+
+  text-shadow:
+    0 0 15px rgba(255, 96, 179, .7);
+
+  transform-style: preserve-3d;
+
+  animation:
+    particleFloat 5s ease-in-out infinite;
+}
+
+.particle-one {
+  left: 12%;
+  top: 25%;
+  font-size: 20px;
+  animation-delay: -1s;
+}
+
+.particle-two {
+  right: 15%;
+  top: 20%;
+  font-size: 14px;
+  animation-delay: -3s;
+}
+
+.particle-three {
+  right: 10%;
+  bottom: 24%;
+  font-size: 22px;
+  animation-delay: -2s;
+}
+
+.particle-four {
+  left: 20%;
+  bottom: 17%;
+  font-size: 13px;
+  animation-delay: -4s;
+}
+
+@keyframes particleFloat {
+  0%, 100% {
+    transform:
+      translate3d(0, 0, 20px)
+      rotate(0deg);
+    opacity: .45;
+  }
+
+  50% {
+    transform:
+      translate3d(10px, -25px, 90px)
+      rotate(25deg);
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   SPECIAL MEMORY CONTENT
+   ========================================================= */
+
+.featured-content {
+  position: relative;
+
+  z-index: 10;
+
+  max-width: 600px;
+
+  transform:
+    translateZ(100px);
+}
+
+.featured-content h2 {
+  text-shadow:
+    0 8px 35px rgba(0,0,0,.5);
+}
+
+.tiny-heart {
+  display: inline-block;
+
+  color: #ff75b9;
+
+  text-shadow:
+    0 0 25px rgba(255, 87, 171, .7);
+
+  animation:
+    tinyHeartPulse 2s ease-in-out infinite;
+}
+
+@keyframes tinyHeartPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+.memory-line {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 28px;
+
+  opacity: .75;
+}
+
+.memory-line span {
+  height: 1px;
+
+  width: 50px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255,200,230,.7)
+    );
+}
+
+.memory-line span:last-child {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,200,230,.7),
+      transparent
+    );
+}
+
+.memory-line small {
+  font-size: 10px;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+
+  color: rgba(255,255,255,.62);
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .featured-3d {
+    min-height: 650px;
+
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .love3d-scene {
+    width: 340px;
+    height: 340px;
+
+    right: 50%;
+    top: 34%;
+
+    transform:
+      translate(50%, -50%)
+      scale(.82);
+  }
+
+  .featured-content {
+    width: 100%;
+
+    transform:
+      translateZ(50px);
+
+    padding-top: 270px;
+  }
+
+  .love3d-orbit {
+    opacity: .7;
+  }
+}
+
+
+@media (max-width: 500px) {
+
+  .featured-3d {
+    min-height: 610px;
+
+    padding: 25px;
+  }
+
+  .love3d-scene {
+    width: 290px;
+    height: 290px;
+
+    top: 31%;
+
+    transform:
+      translate(50%, -50%)
+      scale(.68);
+  }
+
+  .love3d-heart {
+    width: 125px;
+    height: 125px;
+  }
+
+  .love3d-heart::before,
+  .love3d-heart::after {
+    width: 125px;
+    height: 125px;
+  }
+
+  .love3d-heart::before {
+    top: -62px;
+  }
+
+  .love3d-heart::after {
+    left: 62px;
+  }
+
+  .featured-content {
+    padding-top: 245px;
+  }
+
+  .featured-content h2 {
+    font-size: 48px;
+  }
+
+  .memory-line {
+    gap: 7px;
+  }
+
+  .memory-line small {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .love3d-heart,
+  .love3d-heart span,
+  .love3d-glow,
+  .love3d-orbit,
+  .love3d-particle,
+  .tiny-heart,
+  .featured-3d::before,
+  .featured-3d::after {
+    animation: none !important;
+  }
+}
